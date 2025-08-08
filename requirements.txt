@@ -1,0 +1,20 @@
+numpy
+pandas
+matplotlib
+tensorflow
+ipykernel
+tqdm
+requests
+pillow
+streamlit
+
+#data set link
+# tacodataset.org
+
+
+#dataset structure
+# waste_dataset/
+# ├── hazardous  
+# │── organic
+# │── plastic
+# │── recyclable     
